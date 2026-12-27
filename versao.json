@@ -1,11 +1,11 @@
 {
-  "codigo": 13,
-  "versao": "1.3",
-  "arquivo": "memlab-1.3.apk",
-  "tamanho": 16012634,
-  "sha256": "359d2ac1bde2fafd3ba84b7dd181e3e7e2275e7d970c19b099f6cfb1f4385b87",
+  "codigo": 14,
+  "versao": "1.4",
+  "arquivo": "memlab-1.4.apk",
+  "tamanho": 16029014,
+  "sha256": "306852c71af2bc3858edacb14bbe085725aa70cd42675c6cf70f9b8565125022",
   "novidades": [
-    "Aviso quando sai uma versão nova",
-    "Versão atual na Ajuda"
+    "O texto do registro não fica mais cortado em cima",
+    "As abas ficam separadas do que rola por baixo"
   ]
 }
