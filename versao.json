@@ -1,0 +1,11 @@
+{
+  "codigo": 13,
+  "versao": "1.3",
+  "arquivo": "memlab-1.3.apk",
+  "tamanho": 16012634,
+  "sha256": "359d2ac1bde2fafd3ba84b7dd181e3e7e2275e7d970c19b099f6cfb1f4385b87",
+  "novidades": [
+    "Aviso quando sai uma versão nova",
+    "Versão atual na Ajuda"
+  ]
+}
