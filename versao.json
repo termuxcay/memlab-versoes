@@ -1,11 +1,13 @@
 {
-  "codigo": 14,
-  "versao": "1.4",
-  "arquivo": "memlab-1.4.apk",
-  "tamanho": 16029014,
-  "sha256": "306852c71af2bc3858edacb14bbe085725aa70cd42675c6cf70f9b8565125022",
+  "codigo": 17,
+  "versao": "1.6",
+  "arquivo": "memlab-1.6.apk",
+  "tamanho": 16045398,
+  "sha256": "0f135f1c0f235748bfe87723dfa5fa4e3e656477b0dafc4fd9cda2c1182e82ba",
   "novidades": [
-    "O texto do registro não fica mais cortado em cima",
-    "As abas ficam separadas do que rola por baixo"
+    "O registro do jogo esconde as linhas de anúncio e do Google Play",
+    "Linhas iguais seguidas aparecem juntas, com a contagem",
+    "Ao copiar e exportar, os erros e as quedas vêm primeiro",
+    "A janela se ajusta com o celular deitado"
   ]
 }

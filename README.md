@@ -2,16 +2,22 @@
 
 <p align="center"><a href="https://github.com/termuxcay/memlab-versoes/raw/main/memlab.apk"><img src="imagens/baixar.png" width="320" alt="Baixar a versão mais nova"></a></p>
 
-<p align="center"><b>Versão 1.4</b>, 27 de dezembro de 2026. 15 MB. Android 10 ou mais novo.</p>
+<p align="center"><b>Versão 1.6</b>, 27 de dezembro de 2026. 15 MB. Android 10 ou mais novo.</p>
 
 O MemLab é um editor de memória para jogos offline de um jogador no Android. Você abre o jogo por ele e uma janela flutuante ajuda a achar um número, como moedas ou vidas, e a mudar esse número.
 
 Não precisa de root.
 
-## O que mudou na 1.4
+## O que mudou na 1.6
 
-- O texto do registro, na aba Tools, não fica mais cortado no alto.
-- As abas ficam separadas do conteúdo que rola por baixo.
+Tudo na aba Tools, no registro do jogo:
+
+- As linhas de anúncio e do Google Play ficam escondidas. Para ver, abra os filtros e desligue o botão.
+- Linhas iguais, uma atrás da outra, aparecem juntas, com a contagem.
+- Ao copiar e ao exportar, os erros e as quedas vêm primeiro.
+- A janela se ajusta quando o celular está deitado.
+
+Os erros e as quedas nunca ficam escondidos.
 
 ## O que ele faz
 
